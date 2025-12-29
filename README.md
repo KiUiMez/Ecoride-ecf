@@ -3,17 +3,17 @@
 ## 🚀 **Déploiement & Accès PROD**
 
 ### **Site en ligne (InfinityFree)**
-
 🌐 URL : https://ecoride123.gt.tc/?i=1
-🔐 Admin : /admin.php → admin2025
-👨‍💼 Employé : /espace_employe.php → employe2025
-👤 Chauffeur : /profil.php → testtest
+🔐 Admin : https://ecoride123.gt.tc/?i=1/admin.php → admin2025
+👨‍💼 Employé : https://ecoride123.gt.tc/?i=1/espace_employe.php → employe2025
+👤 Chauffeur : https://ecoride123.gt.tc/?i=1/profil.php → testtest
 
+text
 
 ### **Installation locale**
 📥 Import dump_bdd.sql (phpMyAdmin)
 
-📂 Copie fichiers → htdocs/XAMPP
+📂 Copie fichiers → htdocs/XAMPP/ecoride
 
 ⚙️ Édite bootstrap.php (config PDO locale)
 
@@ -21,6 +21,7 @@
 
 🌐 http://localhost:8000
 
+text
 
 ## 📊 **US ECF VALIDÉES (13/13)**
 
@@ -42,26 +43,36 @@ Base : MySQL 8 (10 tables)
 Sécurité : Sessions + Hash mdp + CSRF
 Responsive : Mobile-first (Bootstrap)
 
+text
 
 ## 👥 **Identifiants TEST COMPLETS**
-🔑 ADMIN
-→ /admin.php
+
+### **🔑 ADMIN (Créer employés)**
+→ https://ecoride123.gt.tc/?i=1/admin.php
 → MDP : admin2025
-→ Créer employés / Suspendre users / Stats
+→ Créer employé : pseudo "testemploye" / email "testemploye@ecoride.com"
+→ MDP employé : employe2025
 
-👨‍💼 EMPLOYE
-→ Pseudo : testemploye@ecoride.com
+text
+
+### **👨‍💼 EMPLOYE**
+→ Pseudo : testemploye
 → MDP : employe2025
-→ /espace_employe.php (valider avis)
+→ https://ecoride123.gt.tc/?i=1/espace_employe.php
 
-🚗 CHAUFFEUR
+text
+
+### **🚗 CHAUFFEUR**
 → Pseudo : testtest
 → MDP : test123
 → 20 crédits → Ajouter trajets
 
-👤 UTILISATEUR
+text
+
+### **👤 UTILISATEUR**
 → Inscription libre (20cr offerts)
 
+text
 
 ## 📁 **Structure projet**
 ├── admin.php (US13 - Dashboard stats)
@@ -76,19 +87,30 @@ Responsive : Mobile-first (Bootstrap)
 ├── dump_bdd.sql (10 tables)
 └── templates/partials/ (header/footer)
 
+text
 
 ## 🗄 **Base de données (10 tables)**
 utilisateurs (id, pseudo, email, credits, role, photo)
+
 covoiturages (id, titre, status, vehicule_id, prix)
+
 reservations (user_id, trajet_id, credits_utilises)
+
 vehicules (marque, energie, nb_places)
+
 avis (note, valide, employe_id)
+
 trajets_problematiques
+
 sessions_users
+
 categories_trajets
+
 paiements
+
 notifications
 
+text
 
 ## 📈 **Fonctionnalités Admin (US13)**
 ✅ Stats 4 cartes (users/trajets/résa/credits)
@@ -97,15 +119,22 @@ notifications
 ✅ Ajouter covoiturage test
 ✅ Dashboard responsive
 
+text
 
 ## 🎯 **Test complet ECF (5 min)**
-/ → Recherche covoiturage
-Inscription → 20cr offerts
-/profil.php → Ajouter véhicule
-/ajouter_trajet.php → Nouveau trajet
-/admin.php → admin2025 → Stats
-Créer employé → Suspendre user
+https://ecoride123.gt.tc/?i=1 → Recherche covoiturage
 
+Inscription → 20cr offerts
+
+/profil.php → Ajouter véhicule
+
+/ajouter_trajet.php → Nouveau trajet
+
+/admin.php → admin2025 → Stats + Créer employé
+
+/espace_employe.php → employe2025 → Valider avis
+
+text
 
 ## 🔗 **Liens jury**
 🌐 PROD : https://ecoride123.gt.tc/?i=1
@@ -113,10 +142,11 @@ Créer employé → Suspendre user
 💾 GitHub : https://github.com/KiUiMez/Ecoride-ecf
 🗄 Backup : dump_bdd.sql (inclus)
 
+text
 
 ---
 
-**Auteur** : [KHALID MEZIANE]  
+**Auteur** : KiUiMez  
 **ECF Décembre 2025** - **13/13 US validées** - **Titre Professionnel** 🎓
 
 **Présenté le** : 29/12/2025
