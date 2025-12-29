@@ -4,7 +4,7 @@
 
 ### **Site en ligne (InfinityFree)**
 
-🌐 URL : http://ecoride123.gt.tc.infinityfreeapp.com
+🌐 URL : https://ecoride123.gt.tc/?i=1
 🔐 Admin : /admin.php → admin2025
 👨‍💼 Employé : /espace_employe.php → employe2025
 👤 Chauffeur : /profil.php → testtest
@@ -108,7 +108,7 @@ Créer employé → Suspendre user
 
 
 ## 🔗 **Liens jury**
-🌐 PROD : http://ecoride123.gt.tc.infinityfreeapp.com
+🌐 PROD : https://ecoride123.gt.tc/?i=1
 📱 Mobile : OK Bootstrap responsive
 💾 GitHub : https://github.com/KiUiMez/Ecoride-ecf
 🗄 Backup : dump_bdd.sql (inclus)
