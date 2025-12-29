@@ -110,13 +110,13 @@ Créer employé → Suspendre user
 ## 🔗 **Liens jury**
 🌐 PROD : http://ecoride123.gt.tc.infinityfreeapp.com
 📱 Mobile : OK Bootstrap responsive
-💾 GitHub : https://github.com/[TON_USERNAME]/ecoride-ecf
+💾 GitHub : https://github.com/KiUiMez/Ecoride-ecf
 🗄 Backup : dump_bdd.sql (inclus)
 
 
 ---
 
-**Auteur** : [TON NOM]  
+**Auteur** : [KHALID MEZIANE]  
 **ECF Décembre 2025** - **13/13 US validées** - **Titre Professionnel** 🎓
 
 **Présenté le** : 29/12/2025
